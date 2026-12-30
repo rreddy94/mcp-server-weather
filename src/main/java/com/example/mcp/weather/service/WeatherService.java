@@ -1,6 +1,6 @@
 package com.example.mcp.weather.service;
 
-import com.example.mcp.weather.WeatherResponse;
+import com.example.mcp.weather.model.WeatherResponse;
 import lombok.extern.slf4j.Slf4j;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

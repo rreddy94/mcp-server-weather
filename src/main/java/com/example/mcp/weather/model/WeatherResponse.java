@@ -1,4 +1,4 @@
-package com.example.mcp.weather;
+package com.example.mcp.weather.model;
 
 import java.time.LocalDateTime;
 
