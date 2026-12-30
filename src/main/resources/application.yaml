@@ -1,3 +1,9 @@
-spring.application.name=mcp.weather
+spring:
+  application:
+    name: mcp-server-weather
 
 
+  ai:
+    mcp:
+      server:
+        protocol: STREAMABLE
